@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320">
+  <style>
+    .bg{fill:#0a0a0a}
+    .edge{fill:none;stroke:#1f1f1f;stroke-width:2}
+    .hole{fill:#000;stroke:#2e2e2e;stroke-width:3}
+    .trace{fill:none;stroke:#262626;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+    .pulse{fill:none;stroke:#ffffff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:5 95;animation:run 3s linear infinite}
+    .d1{animation-duration:2.6s}.d2{animation-duration:3.4s;animation-delay:-1s}.d3{animation-duration:2.2s;animation-delay:-.5s}
+    .d4{animation-duration:3.8s;animation-delay:-2s}.d5{animation-duration:2.9s;animation-delay:-1.4s}
+    @keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+    .via{fill:#0a0a0a;stroke:#4a4a4a;stroke-width:3}
+    .chip{fill:#121212;stroke:#4d4d4d;stroke-width:1.5}
+    .name{font:700 38px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#f5f5f5;letter-spacing:5px}
+    .sub{font:400 14px ui-monospace,Menlo,Consolas,monospace;fill:#8c8c8c;letter-spacing:3px}
+    .silk{font:11px ui-monospace,Menlo,Consolas,monospace;fill:#5c5c5c}
+    .comp{fill:#1a1a1a;stroke:#3d3d3d;stroke-width:1.5}
+    .led{fill:#ffffff;animation:blink 1.2s steps(1) infinite}
+    .led2{fill:#bdbdbd;animation:blink 0.4s steps(1) infinite}
+    @keyframes blink{50%{fill:#1e1e1e}}
+    .cursor{fill:#f5f5f5;animation:cur 1s steps(1) infinite}
+    @keyframes cur{50%{opacity:0}}
+  </style>
+  <defs>
+    <pattern id="pinsH" width="20" height="12" patternUnits="userSpaceOnUse" x="300" y="0">
+      <rect x="6" y="0" width="8" height="12" fill="#7a7a7a"/>
+    </pattern>
+    <pattern id="pinsV" width="12" height="20" patternUnits="userSpaceOnUse" x="0" y="95">
+      <rect x="0" y="6" width="12" height="8" fill="#7a7a7a"/>
+    </pattern>
+  </defs>
+
+  <rect class="bg" width="1000" height="320" rx="14"/>
+  <rect class="edge" x="8" y="8" width="984" height="304" rx="10"/>
+  <circle class="hole" cx="30" cy="30" r="9"/><circle class="hole" cx="970" cy="30" r="9"/>
+  <circle class="hole" cx="30" cy="290" r="9"/><circle class="hole" cx="970" cy="290" r="9"/>
+
+  <!-- trilhas -->
+  <g>
+    <path class="trace" d="M278 105 H210 L180 75 H60"/>
+    <path class="trace" d="M278 145 H140 L110 115 H8"/>
+    <path class="trace" d="M278 185 H160 L130 215 H60"/>
+    <path class="trace" d="M278 205 H220 L190 235 V312"/>
+    <path class="trace" d="M722 105 H790 L820 75 H940"/>
+    <path class="trace" d="M722 145 H860 L890 115 H992"/>
+    <path class="trace" d="M722 185 H840 L870 215 H940"/>
+    <path class="trace" d="M722 205 H780 L810 235 V312"/>
+    <path class="trace" d="M350 73 V45 L380 15 H560"/>
+    <path class="trace" d="M650 73 V40 L682 8"/>
+    <path class="trace" d="M370 247 V275 L340 305 H220"/>
+    <path class="trace" d="M630 247 V280 L662 312"/>
+  </g>
+  <!-- sinais -->
+  <g>
+    <path class="pulse d1" pathLength="100" d="M278 105 H210 L180 75 H60"/>
+    <path class="pulse d2" pathLength="100" d="M278 145 H140 L110 115 H8"/>
+    <path class="pulse d3" pathLength="100" d="M278 185 H160 L130 215 H60"/>
+    <path class="pulse d4" pathLength="100" d="M278 205 H220 L190 235 V312"/>
+    <path class="pulse d5" pathLength="100" d="M722 105 H790 L820 75 H940"/>
+    <path class="pulse d1" pathLength="100" d="M722 145 H860 L890 115 H992"/>
+    <path class="pulse d4" pathLength="100" d="M722 185 H840 L870 215 H940"/>
+    <path class="pulse d2" pathLength="100" d="M722 205 H780 L810 235 V312"/>
+    <path class="pulse d3" pathLength="100" d="M350 73 V45 L380 15 H560"/>
+    <path class="pulse d5" pathLength="100" d="M650 73 V40 L682 8"/>
+    <path class="pulse d2" pathLength="100" d="M370 247 V275 L340 305 H220"/>
+    <path class="pulse d1" pathLength="100" d="M630 247 V280 L662 312"/>
+  </g>
+  <circle class="via" cx="60" cy="75" r="6"/><circle class="via" cx="60" cy="215" r="6"/>
+  <circle class="via" cx="940" cy="75" r="6"/><circle class="via" cx="940" cy="215" r="6"/>
+  <circle class="via" cx="560" cy="15" r="6"/><circle class="via" cx="220" cy="305" r="6"/>
+
+  <!-- componentes -->
+  <rect class="comp" x="70" y="150" width="34" height="16" rx="2"/><text class="silk" x="70" y="145">R1</text>
+  <rect class="comp" x="900" y="150" width="34" height="16" rx="2"/><text class="silk" x="900" y="145">C7</text>
+  <rect class="comp" x="460" y="270" width="80" height="26" rx="13"/><text class="silk" x="470" y="287">Y1 16MHz</text>
+  <rect class="comp" x="420" y="22" width="40" height="22" rx="2"/><text class="silk" x="465" y="38">U2</text>
+  <circle class="led" cx="880" cy="270" r="6"/><text class="silk" x="892" y="274">PWR</text>
+  <circle class="led2" cx="880" cy="292" r="6"/><text class="silk" x="892" y="296">TX</text>
+
+  <!-- MCU -->
+  <rect x="300" y="73" width="400" height="12" fill="url(#pinsH)"/>
+  <rect x="300" y="235" width="400" height="12" fill="url(#pinsH)"/>
+  <rect x="278" y="95" width="12" height="130" fill="url(#pinsV)"/>
+  <rect x="710" y="95" width="12" height="130" fill="url(#pinsV)"/>
+  <rect class="chip" x="290" y="85" width="420" height="150" rx="5"/>
+  <circle cx="308" cy="103" r="5" fill="#2c2c2c"/>
+  <text class="silk" x="292" y="66">U1</text>
+
+  <text class="name" x="500" y="162" text-anchor="middle">ALAN TENORIO<tspan class="cursor">█</tspan></text>
+    <text class="sub" x="500" y="198" text-anchor="middle">HARDWARE DESIGN // EMBEDDED SYSTEMS</text>
+  <text class="silk" x="500" y="222" text-anchor="middle">ENGENHARIA ELETRÔNICA · UFPE</text>
+</svg>
