@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Alan Tenorio — Hardware Design e Sistemas Embarcados"/>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: C, C++, Python, KiCad, STM32, ESP32, Arduino, FreeRTOS"/>
+<!-- <img src="./assets/stack.svg" width="100%" alt="Stack: C, C++, Python, KiCad, STM32, ESP32, Arduino, FreeRTOS"/> -->
 
 <img src="./assets/scope.svg" width="100%" alt="Osciloscópio"/>
 
