@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
+  <style>
+    .s{fill:none;stroke-width:2;stroke-linejoin:round}
+    .scroll{animation:go 4s linear infinite}
+    @keyframes go{to{transform:translateX(-400px)}}
+    .lbl{font:700 12px ui-monospace,Menlo,Consolas,monospace;fill:#9a9a9a}
+    .hdr{font:12px ui-monospace,Menlo,Consolas,monospace;fill:#6b6b6b}
+    .hex{font:700 12px ui-monospace,Menlo,Consolas,monospace;fill:#ffffff}
+    .dot{fill:#fff;animation:b 0.8s steps(1) infinite}
+    @keyframes b{50%{fill:#2a2a2a}}
+  </style>
+  <defs>
+    <clipPath id="area"><rect x="120" y="36" width="860" height="204"/></clipPath>
+    <g id="frame">
+      <path class="s" stroke="#9a9a9a" d="M0 8 H30 V28 H210 V8 H230 V28 H390 V8 H400"/>
+      <path class="s" stroke="#ffffff" d="M0 68 H40 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 H240 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10 V48 h10 V68 h10"/>
+      <path class="s" stroke="#e0e0e0" d="M0 108 H50 V88 H70 V108 H90 V88 H130 V108 H170 V88 H190 V108 H250 V88 H290 V108 H310 V88 H350 V108 H370 V88 H390 V108 H400"/>
+      <path class="s" stroke="#7d7d7d" d="M0 148 H60 V128 H100 V148 H140 V128 H160 V148 H260 V128 H280 V148 H320 V128 H360 V148 H400"/>
+      <polygon points="40,180 48,168 192,168 200,180 192,192 48,192" fill="#161616" stroke="#ffffff" stroke-width="1.5"/>
+      <text class="hex" x="120" y="184" text-anchor="middle">0xA5 ⇄ 0x3C</text>
+      <polygon points="240,180 248,168 392,168 400,180 392,192 248,192" fill="#161616" stroke="#8c8c8c" stroke-width="1.5"/>
+      <text class="hex" x="320" y="184" text-anchor="middle">0xC0 ⇄ 0xDE</text>
+    </g>
+  </defs>
+  <rect width="1000" height="250" rx="14" fill="#0a0a0a"/>
+  <circle class="dot" cx="26" cy="20" r="5"/>
+  <text class="hdr" x="38" y="24">LOGIC ANALYZER · SPI MODE 0 · 1 MHz · capturando...</text>
+  <path d="M110 36 V240" stroke="#222"/>
+  <text class="lbl" x="20" y="64">CS</text>
+  <text class="lbl" x="20" y="104">SCK</text>
+  <text class="lbl" x="20" y="144">MOSI</text>
+  <text class="lbl" x="20" y="184">MISO</text>
+  <text class="lbl" x="20" y="224">DECODE</text>
+  <g clip-path="url(#area)">
+    <g transform="translate(120 46)">
+      <g class="scroll">
+        <use href="#frame" x="0"/><use href="#frame" x="400"/><use href="#frame" x="800"/>
+      </g>
+    </g>
+  </g>
+</svg>
