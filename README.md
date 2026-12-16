@@ -2,8 +2,6 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Alan Tenorio — Hardware Design e Sistemas Embarcados"/>
 
-<img src="./assets/about.svg" width="100%" alt="Sobre: estudante de Engenharia Eletrônica na UFPE, focado em hardware e sistemas embarcados"/>
-
 <img src="./assets/stack.svg" width="100%" alt="Stack: C, C++, Python, KiCad, STM32, ESP32, Arduino, FreeRTOS"/>
 
 <img src="./assets/scope.svg" width="100%" alt="Osciloscópio"/>
